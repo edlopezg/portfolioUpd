@@ -136,7 +136,7 @@ export const content = {
         {
           company: "Muhami — TV Azteca Project",
           role: "Full Stack Developer",
-          dates: "Feb 2025 – Present",
+          dates: "Feb 2025 – Dec 2026",
           location: "Mexico City (Hybrid)",
           highlights: [
             "Designed and built end-to-end modules (backend and frontend) for TV Azteca's sales system, applying Hexagonal Architecture, Domain-Driven Design (DDD) and CQRS.",
@@ -329,7 +329,7 @@ export const content = {
         {
           company: "Muhami — Proyecto TV Azteca",
           role: "Desarrollador Full Stack",
-          dates: "Feb 2025 – Actualidad",
+          dates: "Feb 2025 – Dic 2026",
           location: "Ciudad de México (Híbrido)",
           highlights: [
             "Diseñé y construí módulos end-to-end (backend y frontend) del sistema de ventas de TV Azteca, aplicando arquitectura hexagonal, Domain-Driven Design (DDD) y CQRS.",
